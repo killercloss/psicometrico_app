@@ -43,17 +43,8 @@ Admin:
 
 Este es un prototipo para pruebas locales. Para uso institucional real, conviene agregar:
 
-- Contraseñas de admin con hash.
 - HTTPS.
 - Aviso de privacidad y consentimiento informado.
 - Respaldos automáticos.
 - Protección CSRF.
 - Validación psicométrica formal del instrumento.
-- Revisión jurídica y académica antes de usar resultados como criterio de admisión.
-
-
-## Cambio v3
-
-- Se agregó catálogo editable de maestrías y doctorados en `admin/programas.php`.
-- Al dar de alta o editar aspirantes, el programa ahora se selecciona desde un combobox.
-- La tabla `programas` se crea y se precarga desde `database.sql`.
